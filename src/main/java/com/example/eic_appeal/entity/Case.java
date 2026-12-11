@@ -19,37 +19,40 @@ public class Case {
     @Column(name = "opp_party")
     private String oppParty;
 
-    // Getter and Setter
-
-    public Integer getCaseIndex() {
-        return caseIndex;
+    // Required by JPA
+    public Case() {
     }
 
-    public void setCaseIndex(Integer caseIndex) {
+    // Used for your mock data in CaseService
+    public Case(Integer caseIndex, String caseNumber) {
         this.caseIndex = caseIndex;
+        this.caseNumber = caseNumber;
+    }
+
+    //getter
+    public Integer getCaseIndex() {
+        return caseIndex;
     }
 
     public String getCaseNumber() {
         return caseNumber;
     }
 
-    public void setCaseNumber(String caseNumber) {
-        this.caseNumber = caseNumber;
-    }
-
     public String getFirstParty() {
         return firstParty;
-    }
-
-    public void setFirstParty(String firstParty) {
-        this.firstParty = firstParty;
     }
 
     public String getOppParty() {
         return oppParty;
     }
 
-    public void setOppParty(String oppParty) {
-        this.oppParty = oppParty;
+    //setter
+    public void setCaseIndex(Integer caseIndex) {
+        this.caseIndex = caseIndex;
     }
+
+    public void setCaseNumber(String caseNumber) {
+        this.caseNumber = caseNumber;
+    }
+
 }
