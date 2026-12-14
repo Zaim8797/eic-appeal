@@ -10,7 +10,7 @@ public class Case {
     @Column(name = "case_index")
     private Integer caseIndex;
 
-    @Column(name = "case_number")
+    @Column(name = "case_no_full")
     private String caseNumber;
 
     @Column(name = "first_party")

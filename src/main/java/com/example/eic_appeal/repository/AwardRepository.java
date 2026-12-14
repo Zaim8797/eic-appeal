@@ -18,7 +18,7 @@ public interface AwardRepository extends JpaRepository<Award, Integer> {
             a.award_index AS awardIndex,
             a.award_number AS awardNumber,
             a.case_index AS caseIndex,
-            r.case_number AS caseNumber,
+            r.case_no_full AS caseNumber,
             r.first_party AS firstParty,
             r.opp_party AS oppParty
         FROM cmgt_award a
@@ -34,7 +34,7 @@ public interface AwardRepository extends JpaRepository<Award, Integer> {
             a.award_index AS awardIndex,
             a.award_number AS awardNumber,
             a.case_index AS caseIndex,
-            r.case_number AS caseNumber,
+            r.case_no_full AS caseNumber,
             r.first_party AS firstParty,
             r.opp_party AS oppParty
         FROM cmgt_award a
