@@ -32,4 +32,13 @@ public class JwtService {
                 .signWith(getSigningKey())
                 .compact();
     }
+
+
+    public void validateToken(String token) {
+        Jwts.parser()
+                .verifyWith(getSigningKey())
+                .build()
+                .parseSignedClaims(token);
+    }
+
 }
