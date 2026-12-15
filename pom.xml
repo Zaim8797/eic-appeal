@@ -57,14 +57,14 @@
             <scope>test</scope>
         </dependency>
 
-        #JWT method
+<!--        JWT method-->
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-api</artifactId>
             <version>0.12.6</version>
         </dependency>
 
-        #generate n validate token
+<!--        #generate n validate token-->
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-impl</artifactId>
@@ -72,7 +72,7 @@
             <scope>runtime</scope>
         </dependency>
 
-        #JSON processor in JWT
+<!--        #JSON processor in JWT-->
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-jackson</artifactId>
